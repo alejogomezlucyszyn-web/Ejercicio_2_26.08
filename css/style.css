@@ -1,0 +1,22 @@
+body {
+    background-color: #b1834b ;
+    color: #222 ;
+    text-align: center ;
+}
+
+h1 {
+    color: rgb(114, 55, 16) ;
+    text-transform: uppercase ;
+    text-decoration: underline ;
+}
+
+h2 {
+    color: rgb(120, 112, 66) ;
+    text-transform: capitalize ;
+}
+
+p {
+    text-decoration: underline ;
+}
+
+img { display: block ; margin: 0 auto ;}
